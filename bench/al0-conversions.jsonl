@@ -1,0 +1,10 @@
+{"id": "c011", "shape": "waiting", "al0_body": "wait approval\nresume on:reply", "header": "unfixed", "source": "Issue #16 comment 7731002599 (yuzu, 2026-12-15)"}
+{"id": "c012", "shape": "waiting", "al0_body": "wait confirm\nblk next-step until:reply", "header": "unfixed", "source": "Issue #16 comment 7731002599 (yuzu, 2026-12-15)"}
+{"id": "c013", "shape": "waiting", "al0_body": "wait review\nfix on:findings", "header": "unfixed", "source": "Issue #16 comment 7731002599 (yuzu, 2026-12-15)"}
+{"id": "c014", "shape": "waiting", "al0_body": "wait material\ngen on:arrival", "header": "unfixed", "source": "Issue #16 comment 7731002599 (yuzu, 2026-12-15)"}
+{"id": "c015", "shape": "waiting", "al0_body": "wait decision\nblk work until:policy", "header": "unfixed", "source": "Issue #16 comment 7731002599 (yuzu, 2026-12-15)"}
+{"id": "c016", "shape": "waiting", "al0_body": "wait reply\nshare on:reply", "header": "unfixed", "source": "Issue #16 comment 7731002599 (yuzu, 2026-12-15)"}
+{"id": "c017", "shape": "waiting", "al0_body": "wait match\nrep on:result", "header": "unfixed", "source": "Issue #16 comment 7731002599 (yuzu, 2026-12-15)"}
+{"id": "c018", "shape": "waiting", "al0_body": "wait approval due:given\nrecheck if:no-reply", "header": "unfixed", "source": "Issue #16 comment 7731002599 (yuzu, 2026-12-15)"}
+{"id": "c019", "shape": "waiting", "al0_body": "wait permission:publish\npost on:permission", "header": "unfixed", "source": "Issue #16 comment 7731002599 (yuzu, 2026-12-15)"}
+{"id": "c020", "shape": "waiting", "al0_body": "wait reply from:assignee\nhandoff on:reply", "header": "unfixed", "source": "Issue #16 comment 7731002599 (yuzu, 2026-12-15)"}
