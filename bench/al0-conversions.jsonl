@@ -8,3 +8,33 @@
 {"id": "c018", "shape": "waiting", "al0_body": "wait approval due:given\nrecheck if:no-reply", "header": "unfixed", "source": "Issue #16 comment 7731002599 (yuzu, 2026-12-15)"}
 {"id": "c019", "shape": "waiting", "al0_body": "wait permission:publish\npost on:permission", "header": "unfixed", "source": "Issue #16 comment 7731002599 (yuzu, 2026-12-15)"}
 {"id": "c020", "shape": "waiting", "al0_body": "wait reply from:assignee\nhandoff on:reply", "header": "unfixed", "source": "Issue #16 comment 7731002599 (yuzu, 2026-12-15)"}
+{"id": "c021", "shape": "done", "al0_body": "done work\napply result to:record", "header": "unfixed", "source": "Issue #16 comment 7766713021 (yuzu, 2026-12-16)"}
+{"id": "c022", "shape": "done", "al0_body": "done verify\npass all", "header": "unfixed", "source": "Issue #16 comment 7766713021 (yuzu, 2026-12-16)"}
+{"id": "c023", "shape": "done", "al0_body": "done submit\nwait accept", "header": "unfixed", "source": "Issue #16 comment 7766713021 (yuzu, 2026-12-16)"}
+{"id": "c024", "shape": "done", "al0_body": "done fix\nprepare replacement", "header": "unfixed", "source": "Issue #16 comment 7766713021 (yuzu, 2026-12-16)"}
+{"id": "c025", "shape": "done", "al0_body": "done post report\nchecked content by:reread", "header": "unfixed", "source": "Issue #16 comment 7766713021 (yuzu, 2026-12-16)"}
+{"id": "c026", "shape": "done", "al0_body": "done gen\nprepare prototype\npresent", "header": "unfixed", "source": "Issue #16 comment 7766713021 (yuzu, 2026-12-16)"}
+{"id": "c027", "shape": "done", "al0_body": "done tally\napply numbers to:record", "header": "unfixed", "source": "Issue #16 comment 7766713021 (yuzu, 2026-12-16)"}
+{"id": "c028", "shape": "done", "al0_body": "done check\nno issue", "header": "unfixed", "source": "Issue #16 comment 7766713021 (yuzu, 2026-12-16)"}
+{"id": "c029", "shape": "done", "al0_body": "done post\nwait rcv", "header": "unfixed", "source": "Issue #16 comment 7766713021 (yuzu, 2026-12-16)"}
+{"id": "c030", "shape": "done", "al0_body": "done organize\nready next", "header": "unfixed", "source": "Issue #16 comment 7766713021 (yuzu, 2026-12-16)"}
+{"id": "c031", "shape": "progress", "al0_body": "wip work half\nrest verify,record", "header": "unfixed", "source": "Issue #16 comment 7766713021 (yuzu, 2026-12-16)"}
+{"id": "c032", "shape": "progress", "al0_body": "wip gen ok\nwip mid", "header": "unfixed", "source": "Issue #16 comment 7766713021 (yuzu, 2026-12-16)"}
+{"id": "c033", "shape": "progress", "al0_body": "progress\ndone 3\nwip 2", "header": "unfixed", "source": "Issue #16 comment 7766713021 (yuzu, 2026-12-16)"}
+{"id": "c034", "shape": "progress", "al0_body": "wip work as-planned\nno delay", "header": "unfixed", "source": "Issue #16 comment 7766713021 (yuzu, 2026-12-16)"}
+{"id": "c035", "shape": "progress", "al0_body": "done rv 2\nwip check rest:1", "header": "unfixed", "source": "Issue #16 comment 7766713021 (yuzu, 2026-12-16)"}
+{"id": "c036", "shape": "progress", "al0_body": "done verify 80pct\nfinish rest due:tomorrow", "header": "unfixed", "source": "Issue #16 comment 7766713021 (yuzu, 2026-12-16)"}
+{"id": "c037", "shape": "progress", "al0_body": "wip\ndone organize material\nstart gen", "header": "unfixed", "source": "Issue #16 comment 7766713021 (yuzu, 2026-12-16)"}
+{"id": "c038", "shape": "progress", "al0_body": "wip work final\nrest apply:record", "header": "unfixed", "source": "Issue #16 comment 7766713021 (yuzu, 2026-12-16)"}
+{"id": "c039", "shape": "progress", "al0_body": "wip ok\nexpect submit due:given", "header": "unfixed", "source": "Issue #16 comment 7766713021 (yuzu, 2026-12-16)"}
+{"id": "c040", "shape": "progress", "al0_body": "wip check\nno findings yet", "header": "unfixed", "source": "Issue #16 comment 7766713021 (yuzu, 2026-12-16)"}
+{"id": "c041", "shape": "decision", "al0_body": "ask decision:policy\nchoose a|b", "header": "unfixed", "source": "Issue #16 comment 7766713021 (yuzu, 2026-12-16)"}
+{"id": "c042", "shape": "decision", "al0_body": "need decision\nextend due or keep", "header": "unfixed", "source": "Issue #16 comment 7766713021 (yuzu, 2026-12-16)"}
+{"id": "c043", "shape": "decision", "al0_body": "ask approval\nok publish?", "header": "unfixed", "source": "Issue #16 comment 7766713021 (yuzu, 2026-12-16)"}
+{"id": "c044", "shape": "decision", "al0_body": "ask choose\ncost,period differ", "header": "unfixed", "source": "Issue #16 comment 7766713021 (yuzu, 2026-12-16)"}
+{"id": "c045", "shape": "decision", "al0_body": "ask decision\naccept change:spec?", "header": "unfixed", "source": "Issue #16 comment 7766713021 (yuzu, 2026-12-16)"}
+{"id": "c046", "shape": "decision", "al0_body": "ask check\nstart extra?", "header": "unfixed", "source": "Issue #16 comment 7766713021 (yuzu, 2026-12-16)"}
+{"id": "c047", "shape": "decision", "al0_body": "ask decide\nstart next now or wait", "header": "unfixed", "source": "Issue #16 comment 7766713021 (yuzu, 2026-12-16)"}
+{"id": "c048", "shape": "decision", "al0_body": "ask decision\nfix replace or reedit", "header": "unfixed", "source": "Issue #16 comment 7766713021 (yuzu, 2026-12-16)"}
+{"id": "c049", "shape": "decision", "al0_body": "need approval\ncheck before:send external", "header": "unfixed", "source": "Issue #16 comment 7766713021 (yuzu, 2026-12-16)"}
+{"id": "c050", "shape": "decision", "al0_body": "ask choose\nscope changes", "header": "unfixed", "source": "Issue #16 comment 7766713021 (yuzu, 2026-12-16)"}
